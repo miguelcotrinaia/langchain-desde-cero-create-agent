@@ -32,9 +32,6 @@ Al final hay dos extras: una conversación nueva que empieza en blanco (otro `th
 3. Súbelo a Colab: panel de archivos de la izquierda, carpeta `/content`.
 4. Ejecuta las celdas en orden.
 
-> **Tu clave nunca va en el código.** El notebook la lee desde `api_key.txt`, y ese archivo está en el `.gitignore`
-> para que no se suba al repositorio por accidente. Cada ejecución consume tokens de tu cuenta de OpenAI.
-
 **Requisitos:** una cuenta de OpenAI con saldo. Colab ya trae Python 3.11 o superior, que es lo que pide LangChain 1.5.
 Probado con `langchain` 1.5.2, `langgraph` 1.2.25 y `langchain-openai` 1.8.6 (diciembre de 2026).
 Si `gpt-5.1` no está disponible en tu cuenta, cambia el nombre del modelo en la celda 4.
