@@ -7,7 +7,7 @@ consulta pedidos, envía correos y recuerda la conversación.
 
 [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/miguelcotrinaia/langchain-desde-cero-create-agent/blob/main/agente_tienda_create_agent.ipynb)
 
-- 🎥 Video: [ENLACE AL VIDEO]
+- 🎥 Video: [VIDEO](https://www.youtube.com/watch?v=rB9-Ombf4x4)
 - 📺 Playlist: [Agentes de IA desde Cero: LangChain, LangGraph y Google Cloud](https://www.youtube.com/playlist?list=PLBhMqMS_F34E)
 
 ## Lo que vas a aprender
